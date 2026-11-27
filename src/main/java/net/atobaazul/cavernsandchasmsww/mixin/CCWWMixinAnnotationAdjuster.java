@@ -10,6 +10,10 @@ import org.objectweb.asm.tree.MethodNode;
 
 import java.util.List;
 
+/*
+Licensed under LGPL v3.0
+*/
+
 public class CCWWMixinAnnotationAdjuster implements MixinAnnotationAdjuster {
     @Override
     public @Nullable AdjustableAnnotationNode adjust(List<String> targetClassNames, String mixinClassName, MethodNode handler, AdjustableAnnotationNode annotation) {
