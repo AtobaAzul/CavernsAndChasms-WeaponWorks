@@ -10,7 +10,10 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import static net.atobaazul.cavernsandchasmsww.registries.CCWWItems.*;
 
-//Credit: Gloves for All
+/*
+Credit: Gloves for All
+Licensed under LGPL v3.0
+*/
 @Mixin(WeatheringCopperItem.class)
 public interface WeatheringCopperItemMixin {
     @ModifyExpressionValue(
